@@ -1,0 +1,33 @@
+{
+  "id": "nvision-nv9000",
+  "name": "NVISION NV9000",
+  "shortname": "NV9000",
+  "description": "NVISION NV9000 Router Control System",
+  "version": "1.0.0",
+  "license": "MIT",
+  "manufacturer": "NVISION",
+  "products": [
+    "NV9000"
+  ],
+  "keywords": [
+    "router",
+    "routing",
+    "broadcast",
+    "video"
+  ],
+  "repository": "git+https://github.com/bitfocus/companion-module-nvision-nv9000.git",
+  "bugs": "https://github.com/bitfocus/companion-module-nvision-nv9000/issues",
+  "maintainers": [
+    {
+      "name": "User",
+      "email": "user@example.com"
+    }
+  ],
+  "runtime": {
+    "type": "node18",
+    "api": "nodejs-ipc",
+    "apiVersion": "1.0.0",
+    "entrypoint": "../main.js"
+  },
+  "legacyIds": []
+}
